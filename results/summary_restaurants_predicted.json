@@ -1,0 +1,334 @@
+{
+  "reviews": 610,
+  "aspect_mentions": 1097,
+  "aspects": [
+    {
+      "aspect": "food",
+      "mentions": 155,
+      "positive": 113,
+      "neutral": 22,
+      "negative": 20,
+      "negative_share": 0.129,
+      "net_score": 0.6,
+      "phrasings": [
+        "food",
+        "indian food",
+        "japanese food"
+      ],
+      "complaint_examples": [
+        "This made it obvious that the food was n't cooked fresh ; it was obviously made before hand and then reheated .",
+        "However , being foodies , we were utterly disappointed with the food ."
+      ],
+      "praise_examples": [
+        "Food is always fresh and hot - ready to eat !",
+        "Straight-forward , no surprises , very decent Japanese food ."
+      ]
+    },
+    {
+      "aspect": "service",
+      "mentions": 77,
+      "positive": 59,
+      "neutral": 2,
+      "negative": 16,
+      "negative_share": 0.208,
+      "net_score": 0.558,
+      "phrasings": [
+        "service",
+        "bar service",
+        "delivery service"
+      ],
+      "complaint_examples": [
+        "Great food but the service was dreadful !",
+        "Finally , I got sick of the bad service , obnoxious smirks , and snotty back talk ."
+      ],
+      "praise_examples": [
+        "It was pleasantly uncrowded , the service was delightful , the garden adorable , the food -LRB- from appetizers to entrees -RRB- was delectable .",
+        "The food is top notch , the service is attentive , and the atmosphere is great ."
+      ]
+    },
+    {
+      "aspect": "menu",
+      "mentions": 30,
+      "positive": 22,
+      "neutral": 6,
+      "negative": 2,
+      "negative_share": 0.067,
+      "net_score": 0.667,
+      "phrasings": [
+        "menu",
+        "menu with asterisks",
+        "cocktail menu"
+      ],
+      "complaint_examples": [
+        "menu - uneventful , small .",
+        "Between my guest and I , we sampled at least 80 % of the menu , and they were all hits ."
+      ],
+      "praise_examples": [
+        "While there 's a decent menu , it should n't take ten minutes to get your drinks and 45 for a dessert pizza .",
+        "The menu is interesting and quite reasonably priced ."
+      ]
+    },
+    {
+      "aspect": "staff",
+      "mentions": 29,
+      "positive": 22,
+      "neutral": 0,
+      "negative": 7,
+      "negative_share": 0.241,
+      "net_score": 0.517,
+      "phrasings": [
+        "staff",
+        "wait staff",
+        "staff memebers"
+      ],
+      "complaint_examples": [
+        "The wait staff was loud and inconsiderate .",
+        "The staff is arrogant , the prices are way high for Brooklyn ."
+      ],
+      "praise_examples": [
+        "From the beginning , we were met by friendly staff memebers , and the convienent parking at Chelsea Piers made it easy for us to get to the boat .",
+        "I highly recommend it for not just its superb cuisine , but also for its friendly owners and staff ."
+      ]
+    },
+    {
+      "aspect": "price",
+      "mentions": 26,
+      "positive": 18,
+      "neutral": 2,
+      "negative": 6,
+      "negative_share": 0.231,
+      "net_score": 0.462,
+      "phrasings": [
+        "prices",
+        "price",
+        "quality with cheaper prices"
+      ],
+      "complaint_examples": [
+        "Anywhere else , the prices would be 3x as high !",
+        "Could have had better for 1/3 the price in Chinatown ."
+      ],
+      "praise_examples": [
+        "Anytime and everytime I find myself in the neighborhood I will go to Sushi Rose for fresh sushi and great portions all at a reasonable price .",
+        "Good food at the right price , what more can you ask for ."
+      ]
+    },
+    {
+      "aspect": "salad",
+      "mentions": 24,
+      "positive": 16,
+      "neutral": 4,
+      "negative": 4,
+      "negative_share": 0.167,
+      "net_score": 0.5,
+      "phrasings": [
+        "salads",
+        "salad",
+        "entree-sized salads"
+      ],
+      "complaint_examples": [
+        "In fact , this was not a Nicoise salad and was barely eatable .",
+        "The unfortunate lady next to us thought she had ordered a salad -LRB- including asking for salad dressing -RRB- and was instead given a quesedilla ."
+      ],
+      "praise_examples": [
+        "BEST spicy tuna roll , great asian salad .",
+        "Sandwiches , burgers and salads , like the lemon-dressed cobb , are classic successes ."
+      ]
+    },
+    {
+      "aspect": "atmosphere",
+      "mentions": 22,
+      "positive": 21,
+      "neutral": 1,
+      "negative": 0,
+      "negative_share": 0.0,
+      "net_score": 0.955,
+      "phrasings": [
+        "atmosphere",
+        "dining atmosphere"
+      ],
+      "complaint_examples": [],
+      "praise_examples": [
+        "The food is top notch , the service is attentive , and the atmosphere is great .",
+        "Great food , great waitstaff , great atmosphere , and best of all GREAT beer !"
+      ]
+    },
+    {
+      "aspect": "meal",
+      "mentions": 21,
+      "positive": 13,
+      "neutral": 3,
+      "negative": 5,
+      "negative_share": 0.238,
+      "net_score": 0.381,
+      "phrasings": [
+        "meal",
+        "meals",
+        "soup and sandwich meal"
+      ],
+      "complaint_examples": [
+        "Meal was very expensive for what you get .",
+        "The absolute worst service I 've ever experienced and the food was below average -LRB- when they actually gave people the meals they ordered -RRB- ."
+      ],
+      "praise_examples": [
+        "Appetizer are excellent here ; you can make a great -LRB- and inexpensive -RRB- meal out of them .",
+        "For a savory take on the soup and sandwich meal , try the hot and sour soup ."
+      ]
+    },
+    {
+      "aspect": "sushi",
+      "mentions": 20,
+      "positive": 16,
+      "neutral": 2,
+      "negative": 2,
+      "negative_share": 0.1,
+      "net_score": 0.7,
+      "phrasings": [
+        "sushi",
+        "sushi lunch"
+      ],
+      "complaint_examples": [
+        "Certainly not the best sushi in New York , however , it is always fresh , and the place is very clean , sterile .",
+        "The sushi is cut in blocks bigger than my cell phone ."
+      ],
+      "praise_examples": [
+        "I trust the people at Go Sushi , it never disappoints .",
+        "Anytime and everytime I find myself in the neighborhood I will go to Sushi Rose for fresh sushi and great portions all at a reasonable price ."
+      ]
+    },
+    {
+      "aspect": "waiter",
+      "mentions": 19,
+      "positive": 8,
+      "neutral": 1,
+      "negative": 10,
+      "negative_share": 0.526,
+      "net_score": -0.105,
+      "phrasings": [
+        "waiter",
+        "waiters"
+      ],
+      "complaint_examples": [
+        "Our waiter was horrible ; so rude and disinterested .",
+        "I complained to the waiter and then to the manager , but the intensity of rudeness from them just went up ."
+      ],
+      "praise_examples": [
+        "The food did take a few extra minutes to come , but the cute waiters ' jokes and friendliness made up for it .",
+        "Our waiter was friendly and it is a shame that he didnt have a supportive staff to work with ."
+      ]
+    },
+    {
+      "aspect": "wine",
+      "mentions": 19,
+      "positive": 13,
+      "neutral": 4,
+      "negative": 2,
+      "negative_share": 0.105,
+      "net_score": 0.579,
+      "phrasings": [
+        "wine",
+        "wine list",
+        "glass of wine"
+      ],
+      "complaint_examples": [
+        "Our waitress had apparently never tried any of the food , and there was no one to recommend any wine .",
+        "Somewhat disappointing wine list -LRB- only new vintages ."
+      ],
+      "praise_examples": [
+        "The food was extremely tasty , creatively presented and the wine excellent .",
+        "Great wine list and great cocktail menu ."
+      ]
+    },
+    {
+      "aspect": "chicken",
+      "mentions": 19,
+      "positive": 14,
+      "neutral": 3,
+      "negative": 2,
+      "negative_share": 0.105,
+      "net_score": 0.632,
+      "phrasings": [
+        "chicken",
+        "chicken mcnuggets",
+        "buffalo chicken kickers"
+      ],
+      "complaint_examples": [
+        "My chicken was completely dried out and on the cold side and the sauce was not very flavorful .",
+        "Half a chicken with a mountain of rice and beans for $ 6.25 ."
+      ],
+      "praise_examples": [
+        "Entrees include classics like lasagna , fettuccine Alfredo and chicken parmigiana .",
+        "Stay with the roasted chickens and you 'll be fine ."
+      ]
+    },
+    {
+      "aspect": "drink",
+      "mentions": 18,
+      "positive": 10,
+      "neutral": 2,
+      "negative": 6,
+      "negative_share": 0.333,
+      "net_score": 0.222,
+      "phrasings": [
+        "drinks",
+        "drink",
+        "drinks and/or appetizers"
+      ],
+      "complaint_examples": [
+        "Well , it happened because of a graceless manager and a rude bartender who had us waiting 20 minutes for drinks , and then tells us to chill out .",
+        "The food was definitely good , but when all was said and done , I just could n't justify it for the price -LRB- including 2 drinks , $ 100/person -RRB- ..."
+      ],
+      "praise_examples": [
+        "I love the drinks , esp lychee martini , and the food is also VERY good .",
+        "While there 's a decent menu , it should n't take ten minutes to get your drinks and 45 for a dessert pizza ."
+      ]
+    },
+    {
+      "aspect": "appetizer",
+      "mentions": 15,
+      "positive": 12,
+      "neutral": 2,
+      "negative": 1,
+      "negative_share": 0.067,
+      "net_score": 0.733,
+      "phrasings": [
+        "appetizers",
+        "appetizer",
+        "portobello/gorgonzola/sausage appetizer"
+      ],
+      "complaint_examples": [
+        "The lone argentine chorizo appetizer at $ 8.95 was a heavy fennel flavored Italian sausage like the ones that sell for $ 2.99 / lb at the store ."
+      ],
+      "praise_examples": [
+        "It was pleasantly uncrowded , the service was delightful , the garden adorable , the food -LRB- from appetizers to entrees -RRB- was delectable .",
+        "Had a great experience at Trio ... staff was pleasant ; food was tasty and large in portion size - I would highly recommend the portobello/gorgonzola/sausage appetizer and the lobster risotto ."
+      ]
+    },
+    {
+      "aspect": "place",
+      "mentions": 13,
+      "positive": 10,
+      "neutral": 0,
+      "negative": 3,
+      "negative_share": 0.231,
+      "net_score": 0.538,
+      "phrasings": [
+        "place"
+      ],
+      "complaint_examples": [
+        "The service was dreadfully slow -LRB- the place was only half full -RRB- and a smile would have been nice ...",
+        "Who said go when the place is quiet during the day ?"
+      ],
+      "praise_examples": [
+        "Certainly not the best sushi in New York , however , it is always fresh , and the place is very clean , sterile .",
+        "The place is clean , and if you like soul food , then this is the place to be !"
+      ]
+    }
+  ],
+  "top_complaints": [
+    "food",
+    "service",
+    "waiter",
+    "staff",
+    "drink"
+  ]
+}

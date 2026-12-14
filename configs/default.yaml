@@ -1,0 +1,7 @@
+data_root: data/raw
+domains: [laptops, restaurants]
+seed: 0
+crf_grid: [[0.05, 0.01], [0.05, 0.05], [0.2, 0.01], [0.2, 0.05]]
+C_grid: [0.3, 1.0, 3.0]
+bilstm_seeds: [0, 1, 2]
+min_mentions: 5      # aspects with at least this many human-labelled mentions are compared in the seller summary
