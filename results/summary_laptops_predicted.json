@@ -1,0 +1,335 @@
+{
+  "reviews": 418,
+  "aspect_mentions": 589,
+  "aspects": [
+    {
+      "aspect": "os",
+      "mentions": 24,
+      "positive": 13,
+      "neutral": 4,
+      "negative": 7,
+      "negative_share": 0.292,
+      "net_score": 0.25,
+      "phrasings": [
+        "os",
+        "mac os",
+        "apple os"
+      ],
+      "complaint_examples": [
+        "The Mountain Lion OS is not hard to figure out if you are familiar with Microsoft Windows .",
+        "I blame the Mac OS ."
+      ],
+      "praise_examples": [
+        "Works well , and I am extremely happy to be back to an apple OS .",
+        "I was extremely happy with the OS itself ."
+      ]
+    },
+    {
+      "aspect": "screen",
+      "mentions": 20,
+      "positive": 11,
+      "neutral": 2,
+      "negative": 7,
+      "negative_share": 0.35,
+      "net_score": 0.2,
+      "phrasings": [
+        "screen",
+        "built in screen size",
+        "screen display"
+      ],
+      "complaint_examples": [
+        "Cons : Screen resolution .",
+        "At home and the office it gets plugged into an external 24 '' LCD screen , so built in screen size is not terribly important ."
+      ],
+      "praise_examples": [
+        "It has so much more speed and the screen is very sharp .",
+        "It has all the expected features and more + plus a wide screen and more than roomy keyboard ."
+      ]
+    },
+    {
+      "aspect": "performance",
+      "mentions": 18,
+      "positive": 13,
+      "neutral": 1,
+      "negative": 4,
+      "negative_share": 0.222,
+      "net_score": 0.5,
+      "phrasings": [
+        "performance",
+        "hardware performance",
+        "performance of mac mini"
+      ],
+      "complaint_examples": [
+        "It 's not inexpensive but the Hardware performance is impressive for a computer this small .",
+        "But the performance of Mac Mini is a huge disappointment ."
+      ],
+      "praise_examples": [
+        "I can say that I am fully satisfied with the performance that the computer has supplied .",
+        "Amazing Performance for anything I throw at it ."
+      ]
+    },
+    {
+      "aspect": "windows",
+      "mentions": 17,
+      "positive": 4,
+      "neutral": 3,
+      "negative": 10,
+      "negative_share": 0.588,
+      "net_score": -0.353,
+      "phrasings": [
+        "windows",
+        "windows 7",
+        "microsoft windows"
+      ],
+      "complaint_examples": [
+        "Did not enjoy the new Windows 8 and touchscreen functions .",
+        "Lastly , Windows 8 is annoying ."
+      ],
+      "praise_examples": [
+        "And I may be the only one but I am really liking Windows 8 .",
+        "From the speed to the multi touch gestures this operating system beats Windows easily ."
+      ]
+    },
+    {
+      "aspect": "price",
+      "mentions": 17,
+      "positive": 13,
+      "neutral": 0,
+      "negative": 4,
+      "negative_share": 0.235,
+      "net_score": 0.529,
+      "phrasings": [
+        "price",
+        "premium price",
+        "price tag"
+      ],
+      "complaint_examples": [
+        "CONS : Price is a bit ridiculous , kinda heavy .",
+        "If you ask me , for this price it should be included ."
+      ],
+      "praise_examples": [
+        "Everything I wanted and everything I needed and the price was great !",
+        "great price free shipping what else can i ask for !!"
+      ]
+    },
+    {
+      "aspect": "battery",
+      "mentions": 16,
+      "positive": 10,
+      "neutral": 0,
+      "negative": 6,
+      "negative_share": 0.375,
+      "net_score": 0.25,
+      "phrasings": [
+        "battery",
+        "battery life",
+        "battery lifetime"
+      ],
+      "complaint_examples": [
+        "It is really thick around the battery .",
+        "It was also suffering from hardware -LRB- keyboard -RRB- issues , relatively slow performance and shortening battery lifetime ."
+      ],
+      "praise_examples": [
+        "I am pleased with the fast log on , speedy WiFi connection and the long battery life -LRB- > 6 hrs -RRB- .",
+        "The battery life is excellent - 6-7 hours without charging ."
+      ]
+    },
+    {
+      "aspect": "port",
+      "mentions": 15,
+      "positive": 5,
+      "neutral": 6,
+      "negative": 4,
+      "negative_share": 0.267,
+      "net_score": 0.067,
+      "phrasings": [
+        "usb ports",
+        "ports",
+        "dvd drive firewire port"
+      ],
+      "complaint_examples": [
+        "This laptop has only 2 USB ports , and they are both on the same side .",
+        "Only 2 usb ports ... seems kind of ... limited ."
+      ],
+      "praise_examples": [
+        "I like the design and ease of use with the keyboard , plenty of ports .",
+        "The thunderbolt port is awesome !"
+      ]
+    },
+    {
+      "aspect": "feature",
+      "mentions": 14,
+      "positive": 9,
+      "neutral": 3,
+      "negative": 2,
+      "negative_share": 0.143,
+      "net_score": 0.5,
+      "phrasings": [
+        "features",
+        "feature",
+        "veryimportant feature"
+      ],
+      "complaint_examples": [
+        "Sure it 's not light and slim but the features make up for it 100 % .",
+        "No Cd Rom in the new version there 's no way I 'm spending that kind of money on something has less features than the older version ."
+      ],
+      "praise_examples": [
+        "It has all the expected features and more + plus a wide screen and more than roomy keyboard .",
+        "I am still in the process of learning about its features ."
+      ]
+    },
+    {
+      "aspect": "system",
+      "mentions": 13,
+      "positive": 5,
+      "neutral": 2,
+      "negative": 6,
+      "negative_share": 0.462,
+      "net_score": -0.077,
+      "phrasings": [
+        "operating system",
+        "system",
+        "mac system"
+      ],
+      "complaint_examples": [
+        "Then the system would many times not power down without a forced power-off .",
+        "At first , I feel a little bit uncomfortable in using the Mac system ."
+      ],
+      "praise_examples": [
+        "From the speed to the multi touch gestures this operating system beats Windows easily .",
+        "System is running great ."
+      ]
+    },
+    {
+      "aspect": "drive",
+      "mentions": 13,
+      "positive": 3,
+      "neutral": 5,
+      "negative": 5,
+      "negative_share": 0.385,
+      "net_score": -0.154,
+      "phrasings": [
+        "hard drive",
+        "disk drive",
+        "drive"
+      ],
+      "complaint_examples": [
+        "It 's ok but does n't have a disk drive which I did n't know until after I bought it .",
+        "My one complaint is that there was no internal CD drive ."
+      ],
+      "praise_examples": [
+        "I ca n't believe how quiet the hard drive is and how quick this thing boots up .",
+        "WiFi capability , disk drive and multiple USB ports to connect scale and printers was all that was required ."
+      ]
+    },
+    {
+      "aspect": "use",
+      "mentions": 11,
+      "positive": 9,
+      "neutral": 1,
+      "negative": 1,
+      "negative_share": 0.091,
+      "net_score": 0.727,
+      "phrasings": [
+        "use"
+      ],
+      "complaint_examples": [
+        "They are simpler to use ."
+      ],
+      "praise_examples": [
+        "It 's fast , light , and simple to use .",
+        "But I was completely wrong , this computer is UNBELIEVABLE amazing and easy to use ."
+      ]
+    },
+    {
+      "aspect": "keyboard",
+      "mentions": 10,
+      "positive": 6,
+      "neutral": 1,
+      "negative": 3,
+      "negative_share": 0.3,
+      "net_score": 0.3,
+      "phrasings": [
+        "keyboard",
+        "keyboard responds",
+        "roomy keyboard"
+      ],
+      "complaint_examples": [
+        "It has all the expected features and more + plus a wide screen and more than roomy keyboard .",
+        "It feels cheap , the keyboard is not very sensitive ."
+      ],
+      "praise_examples": [
+        "Keyboard responds well to presses .",
+        "i love the keyboard and the screen ."
+      ]
+    },
+    {
+      "aspect": "size",
+      "mentions": 9,
+      "positive": 7,
+      "neutral": 0,
+      "negative": 2,
+      "negative_share": 0.222,
+      "net_score": 0.556,
+      "phrasings": [
+        "size",
+        "smaller size"
+      ],
+      "complaint_examples": [
+        "It 's been time for a new laptop , and the only debate was which size of the Mac laptops , and whether to spring for the retina display .",
+        "The case is now slightly larger than the previous generation , but the lack of an external power supply justifies the small increase in size ."
+      ],
+      "praise_examples": [
+        "Its size is ideal and the weight is acceptable .",
+        "I really like the size and I 'm a fan of the ACERS ."
+      ]
+    },
+    {
+      "aspect": "design",
+      "mentions": 9,
+      "positive": 6,
+      "neutral": 1,
+      "negative": 2,
+      "negative_share": 0.222,
+      "net_score": 0.444,
+      "phrasings": [
+        "design",
+        "graphic design",
+        "graphic design classes"
+      ],
+      "complaint_examples": [
+        "It should n't happen like that , I do n't have any design app open or anything .",
+        "Apple is aware of this issue and this is either old stock or a defective design involving the intel 4000 graphics chipset ."
+      ],
+      "praise_examples": [
+        "The reason why I choose apple MacBook because of their design and the aluminum casing .",
+        "I like the design and ease of use with the keyboard , plenty of ports ."
+      ]
+    },
+    {
+      "aspect": "work",
+      "mentions": 8,
+      "positive": 8,
+      "neutral": 0,
+      "negative": 0,
+      "negative_share": 0.0,
+      "net_score": 1.0,
+      "phrasings": [
+        "works",
+        "iphoto work"
+      ],
+      "complaint_examples": [],
+      "praise_examples": [
+        "Super light , super sexy and everything just works .",
+        "This thing is awesome , everything always works , everything is always easy to set up , everything is compatible , its literally everything I could ask for ."
+      ]
+    }
+  ],
+  "top_complaints": [
+    "windows",
+    "screen",
+    "os",
+    "system",
+    "battery"
+  ]
+}

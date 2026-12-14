@@ -1,0 +1,9 @@
+[project]
+name = "review-insights"
+version = "0.1.0"
+description = "Aspect-based review analysis for sellers: what customers mention, how they feel about each thing, and the top complaints"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
